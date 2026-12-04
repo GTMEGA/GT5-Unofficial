@@ -37,7 +37,7 @@ public class GT_Loader_OreProcessing
         new ProcessingPlate();
         new ProcessingPure();
         new ProcessingRecycling();
-        new ProcessingRotor();
+//        new ProcessingRotor();
         new ProcessingSand();
         new ProcessingSaplings();
         new ProcessingSlab();
