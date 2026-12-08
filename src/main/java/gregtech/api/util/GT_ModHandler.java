@@ -502,10 +502,10 @@ public class GT_ModHandler {
         if (aOutput.length >= 1) {
             RA.addThermalCentrifugeRecipe(aInput, (ItemStack) aOutput[0],
                                           aOutput.length >= 2 ? (ItemStack) aOutput[1] : null,
-                                          aOutput.length >= 3 ? (ItemStack) aOutput[2] : null, aChances, 400, 48);
+                                          aOutput.length >= 3 ? (ItemStack) aOutput[2] : null, aChances, 800, 48);
         } else {
             RA.addThermalCentrifugeRecipe(aInput, null, aOutput.length >= 2 ? (ItemStack) aOutput[1] : null,
-                                          aOutput.length >= 3 ? (ItemStack) aOutput[2] : null, aChances, 400, 48);
+                                          aOutput.length >= 3 ? (ItemStack) aOutput[2] : null, aChances, 800, 48);
         }
         return true;
     }

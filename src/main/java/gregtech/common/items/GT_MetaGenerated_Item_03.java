@@ -46,8 +46,8 @@ public class GT_MetaGenerated_Item_03
         ItemList.LV_Coil.set(addItem(tLastID = 141, "Heating Coil LV", "Cupronickel Coil", o));
         ItemList.MV_Coil.set(addItem(tLastID = 142, "Heating Coil MV", "Nichrome Coil", o));
         ItemList.HV_Coil.set(addItem(tLastID = 143, "Heating Coil HV", "Kanthal Coil", o));
-        ItemList.EV_Coil.set(addItem(tLastID = 144, "Heating Coil EV", "Tungstensteel Coil", o));
-        ItemList.IV_Coil.set(addItem(tLastID = 145, "Heating Coil IV", "Iridium Coil", o));
+        ItemList.EV_Coil.set(addItem(tLastID = 144, "Heating Coil EV", "Molybdenum Disilicate Coil", o));
+        ItemList.IV_Coil.set(addItem(tLastID = 145, "Heating Coil IV", "Tungsten Coil", o));
         ItemList.LuV_Coil.set(addItem(tLastID = 146, "Heating Coil LuV", "Osmiridium Coil", o));
         ItemList.ZPM_Coil.set(addItem(tLastID = 147, "Heating Coil ZPM", "Europium Coil", o));
         ItemList.UV_Coil.set(addItem(tLastID = 148, "Heating Coil UV", "Fluxed Coil", o));

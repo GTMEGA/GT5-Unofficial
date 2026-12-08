@@ -1,9 +1,6 @@
 package gregtech.loaders.oreprocessing;
 
-import gregtech.api.enums.GT_Values;
-import gregtech.api.enums.Materials;
-import gregtech.api.enums.OrePrefixes;
-import gregtech.api.enums.SubTag;
+import gregtech.api.enums.*;
 import gregtech.api.util.GT_ModHandler;
 import gregtech.api.util.GT_OreDictUnificator;
 import gregtech.api.util.GT_Utility;
@@ -46,10 +43,11 @@ public class ProcessingCrushedOre implements gregtech.api.interfaces.IOreRecipeR
 				break;
 			case crushedPurified:
 				GT_ModHandler.addThermalCentrifugeRecipe(GT_Utility.copyAmount(1L, aStack),
-                                                         new int[] { 7000, 3000 },
+                                                         new int[] { 6500, 2500, 1000},
                                                          (int) Math.min(5000L, Math.abs(aMaterial.getMass() * 20L)),
                                                          GT_OreDictUnificator.get(aPrefix == OrePrefixes.crushed ? OrePrefixes.crushedCentrifuged : OrePrefixes.crushedCentrifuged, aMaterial, 1L),
-                                                         GT_OreDictUnificator.get(OrePrefixes.crushedCentrifuged, GT_Utility.selectItemInList(1, aMaterial.mMacerateInto, aMaterial.mOreByProducts), 1L));
+                                                         GT_OreDictUnificator.get(OrePrefixes.crushedCentrifuged, GT_Utility.selectItemInList(1, aMaterial.mMacerateInto, aMaterial.mOreByProducts), 1L),
+														 ItemList.Solid_Waste.get(1L));
 
 				ItemStack tGem = GT_OreDictUnificator.get(OrePrefixes.gem, aMaterial, 1L);
 				if(tGem!=null){
